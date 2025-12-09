@@ -1,0 +1,49 @@
+body {
+  padding-top: 20px; 
+  padding-bottom: 50px;
+  margin: 0;
+}
+
+.contenido-principal {
+  max-width: 1000px; 
+  margin: 0 auto; 
+  padding: 20px;
+}
+
+.padre {
+  text-align: center; 
+}
+
+.img img {
+  width: 100%;
+  object-fit: cover;
+  border-radius: 5px;
+}
+.textoEncima1 {
+  position: relative;
+  top: -400px; 
+  color: white;
+  font-size: 3rem;
+  font-weight: bold;
+  text-shadow: 2px 2px 6px black;
+}
+
+.textoEncima2 {
+  position: relative;
+  top: -380px; 
+  color: white;
+  font-size: 1.5rem;
+  text-shadow: 1px 1px 4px black;
+}
+
+.carousel-inner img {
+  height: 500px;
+  object-fit: cover;
+}
+
+
+
+
+
+
+
